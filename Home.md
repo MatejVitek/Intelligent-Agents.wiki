@@ -18,7 +18,7 @@ The second scenario tasks the agent to visit each of the Tool Racks in turn and 
 
 The First-person controller again allows the user to explore the world, similarly to the first scenario (although shooting is not enabled this time). The score and time elapsed are displayed at the top of the screen. In the scenarios with agents the following controls are available:
 
-- Left mouse button: Cycles through the 3 available camera types: third person (over the shoulder), isometric, and first person.
-- Mouse movement: Left and right movement rotates the camera in the isometric view.
-- Mouse scroll wheel: Zooms the camera in/out in the isometric and third person views.
-- N: Toggles Navigation display mode. The light blue mesh is the Navigation Mesh of the scenario. Red spheres represent the agent's navigational goals and the red lines represent the agent's current planned path.
+- **Left mouse button:** Cycles through the 3 available camera types: third person (over the shoulder), isometric, and first person.
+- **Mouse movement:** Left and right movement rotates the camera in the isometric view.
+- **Mouse scroll wheel:** Zooms the camera in/out in the isometric and third person views.
+- **N:** Toggles Navigation display mode. The light blue mesh is the Navigation Mesh of the scenario. Red spheres represent the agent's navigational goals and the red lines represent the agent's current planned path.
