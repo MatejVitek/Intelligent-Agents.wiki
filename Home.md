@@ -1,8 +1,6 @@
 # Intelligent Agents #
 
-For a link to the full download of the project source and build version, see the README.md file.
-
-The application is built from the same source as is available in the Unity Project folder. The main menu is designed for higher resolutions, so it is recommended to run the application with at least a 1600x900 resolution (though it will work at lower resolutions as well).
+For a link to the full download of the project source and build version, see the README.md file. The application is built from the same source as is available in the Unity Project folder.
 
 ## Main menu ##
 
